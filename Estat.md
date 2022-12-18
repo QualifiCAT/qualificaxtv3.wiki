@@ -37,7 +37,7 @@ Això es pot deure al fet que els episodis caduquen amb el temps, per l'inabasta
 * Beta (7 anys) (exceptuant episodis de la trama central)
 * Bricociència (per a tothom)
 * Dinàmiks (per a tothom)
-* Dracs: cap a nous horitzons (per a tothom)
+* Dracs: cap a nous horitzons (7 anys)
 * Dr. W (per a tothom)
 * Efecte wow (7 anys)
 * El 422 (10 anys) (excepte la 1a temporada)
@@ -78,7 +78,7 @@ Això es pot deure al fet que els episodis caduquen amb el temps, per l'inabasta
 
 Afegir-hi també continguts no disponibles actualment a la plataforma de l'X3 i que no s'indiquen anteriorment.
 
-* InfoK (descartable d'entrada, pel fet de ser un programa informatiu, automàticament és un programa "per a tothom")
+* InfoK (descartable d'entrada, pel fet de ser un programa informatiu, automàticament és un programa "per a tothom", tot i que el web de l'X3 el recomana internament a majors de 7)
 * Jamie Johnson (no té episodis en línia)
 * Judes Xanguet i les maniquins
 * La família del Super3
