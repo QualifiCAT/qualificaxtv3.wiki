@@ -1,1 +1,1 @@
-Welcome to the qualificaxtv3 wiki!
+[Estat](https://github.com/QualifiCAT/qualificaxtv3/wiki/Estat)
