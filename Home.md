@@ -1,1 +1,1 @@
-[Estat](https://github.com/QualifiCAT/qualificaxtv3/wiki/Estat)
+[Estat](https://docs.google.com/document/d/1jqksA13mlj_fsZWzypZTY0_lx-W5IjOOB-4gWVzmmws/edit?usp=sharing)
