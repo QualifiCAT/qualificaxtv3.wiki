@@ -30,11 +30,11 @@ Aquí es poden consultar les sèries i programes analitzats per QualifiCAT.
 
 ### 🟡 Edat global sortint a partir d'analitzar una mostra d'episodis
 
-Això es pot deure al fet que els episodis caduquen amb el temps, per l'inabastable nombre d'episodis, o perquè ja es té prou coneixement que aquella edat correspon als continguts de la sèrie sense necessitat d'analitzar-los tots. Tanmateix, per evitar sorpreses i per detallar-los individualment, sempre s'hauria d'intentar revisar-los tots. Pots ajudar, si vols, contactant a Twitter (@qualifi_cat) en aquest formulari (https://forms.gle/eVUYPuANx7PHfpZd6).
+Això es pot deure al fet que els episodis caduquen amb el temps, per l'inabastable nombre d'episodis, o perquè ja es té prou coneixement que aquella edat correspon als continguts de la sèrie sense necessitat d'analitzar-los tots. Tanmateix, per evitar sorpreses i per detallar-los individualment, sempre s'hauria d'intentar revisar-los tots. Pots ajudar, si vols, contactant a [Twitter](https://twitter.com/qualifi_cat) o en aquest [formulari](https://forms.gle/6w69MUAgxBsgSvd9A).
 
 * Agència galàctica (per a tothom)
 * Bestial! (per a tothom)
-* Beta (7 anys) (exceptuant episodis de la trama central)
+* Beta (7 anys, el web de l'X3 el recomana internament a majors de 7)
 * Bricociència (per a tothom)
 * Dinàmiks (per a tothom)
 * Dracs: cap a nous horitzons (7 anys)
