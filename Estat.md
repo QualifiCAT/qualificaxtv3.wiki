@@ -11,7 +11,7 @@ Aquí es poden consultar les sèries i programes analitzats per QualifiCAT.
 * Guardians de la nit: Kimetsu no Yaiba (13 anys)
 * Hoodie (10 anys)
 * Itch (10 anys)
-* Lara i Kali (7 anys)
+* Lara i Kali (7 anys, el web de l'X3 el recomana internament a majors de 10)
 * Les aventures d'en Massagran (7 anys) (en procés)
 * Les regles de la Floor (10 anys)
 * Lucas etc. (10 anys)
